@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-cream text-navy-dark antialiased selection:bg-blue-primary selection:text-white;
+    }
+}
+
+@layer components {
+
+    /* ─ Global page container — fills full viewport width ─ */
+    .page-container {
+        @apply w-full px-4 sm:px-6 lg:px-8;
+    }
+
+    /* Premium Cards */
+    .card-premium {
+        @apply bg-white border border-blue-light rounded-2xl shadow-sm transition-all duration-300 hover:shadow-premium;
+    }
+
+    .card-base {
+        @apply bg-white border border-cream-dark rounded-2xl shadow-sm transition-all hover:shadow-md;
+    }
+
+    .card-navy {
+        @apply bg-navy-dark border border-navy-light rounded-2xl shadow-sm transition-all;
+    }
+
+    /* Badges - Refined */
+    .badge-base {
+        @apply px-3 py-1 text-[10px] font-900 rounded-lg uppercase tracking-wider shadow-sm;
+    }
+
+    .badge-teal {
+        @apply badge-base bg-blue-pale text-blue-primary border border-blue-primary/20;
+    }
+
+    .badge-blue {
+        @apply badge-base bg-blue-pale text-blue-primary border border-blue-primary/20;
+    }
+
+    .badge-navy {
+        @apply badge-base bg-navy-dark text-white border border-white/5;
+    }
+
+    .badge-amber {
+        @apply badge-base bg-amber-light text-amber-700 border border-amber-200;
+    }
+
+    .badge-green {
+        @apply badge-base bg-emerald-50 text-emerald-700 border border-emerald-200;
+    }
+
+    /* Buttons - Luxe */
+    .btn-base {
+        @apply flex items-center gap-2 px-8 py-4 rounded-2xl font-900 transition-all duration-300 transform active:scale-95;
+    }
+
+    .btn-primary {
+        @apply btn-base bg-blue-primary text-white hover:bg-blue-deep shadow-glow;
+    }
+
+    .btn-secondary {
+        @apply btn-base bg-white border-2 border-cream-dark text-navy-dark hover:bg-cream-dark hover:border-cream-dark;
+    }
+
+    /* Inputs */
+    .input-base {
+        @apply w-full bg-cream-50/50 backdrop-blur-sm border border-cream-dark rounded-2xl px-5 py-3.5 text-navy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-primary/20 focus:border-blue-primary transition-all;
+    }
+
+    /* Glassmorphism */
+    .glass-dark {
+        @apply bg-navy/40 backdrop-blur-2xl border border-white/10;
+    }
+
+    .glass-light {
+        @apply bg-white/40 backdrop-blur-xl border border-white/20;
+    }
+
+    /* Text Effects */
+    .gradient-text-teal {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-primary to-blue-bright;
+    }
+
+    .gradient-text-blue {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-primary to-blue-bright;
+    }
+
+    /* Exam category pill */
+    .exam-pill {
+        @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-800 border;
+    }
+}
+
+@layer utilities {
+    .font-700 {
+        font-weight: 700;
+    }
+
+    .font-800 {
+        font-weight: 800;
+    }
+
+    .font-900 {
+        font-weight: 900;
+    }
+
+    .font-500 {
+        font-weight: 500;
+    }
+
+    .font-600 {
+        font-weight: 600;
+    }
+
+    .glow-blue {
+        text-shadow: 0 0 20px rgba(26, 115, 232, 0.4);
+    }
+
+    @keyframes streak-fire {
+
+        0%,
+        100% {
+            transform: scale(1) translateY(0);
+            filter: drop-shadow(0 0 5px orange);
+        }
+
+        50% {
+            transform: scale(1.1) translateY(-2px);
+            filter: drop-shadow(0 0 15px coral);
+        }
+    }
+
+    .animate-streak-fire {
+        animation: streak-fire 2s ease-in-out infinite;
+    }
+
+    /* GeeksForGeeks-style step number */
+    .step-number {
+        @apply w-8 h-8 rounded-full bg-blue-primary text-white text-sm font-900 flex items-center justify-center shrink-0;
+    }
+}

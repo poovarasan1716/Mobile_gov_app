@@ -1,0 +1,35 @@
+{
+    "name": "upsc-website",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev -p 4028",
+        "build": "next build",
+        "start": "next start",
+        "serve": "next start",
+        "lint": "next lint",
+        "lint:fix": "next lint --fix",
+        "format": "prettier --write ."
+    },
+    "dependencies": {
+        "clsx": "^2.1.1",
+        "framer-motion": "^12.34.3",
+        "lucide-react": "^0.454.0",
+        "next": "15.0.0",
+        "react": "rc",
+        "react-dom": "rc",
+        "tailwind-merge": "^2.6.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/react": "rc",
+        "@types/react-dom": "rc",
+        "autoprefixer": "^10.4.16",
+        "eslint": "^8.0.0",
+        "eslint-config-next": "15.0.0",
+        "postcss": "^8.4.31",
+        "prettier": "^3.0.0",
+        "tailwindcss": "^3.4.1",
+        "typescript": "^5.0.0"
+    }
+}
